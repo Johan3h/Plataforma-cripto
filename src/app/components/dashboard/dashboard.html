@@ -1,0 +1,11 @@
+<div class="dashboard-container">
+  <h2>Plataforma de Monitoreo</h2>
+  <div class="grid">
+    @for (asset of filteredAssets(); track asset.id) {
+      <app-crypto-card 
+        [asset]="asset" 
+        [appHighlightChange]="asset.price">
+      </app-crypto-card>
+    }
+  </div>
+</div>
